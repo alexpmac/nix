@@ -9,7 +9,7 @@
     {
       imports = [
         self.nixosModules.desktopHardware
-        self.nixosModules.niri
+        self.nixosModules.desktop
 
       ];
 
